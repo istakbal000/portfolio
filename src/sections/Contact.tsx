@@ -36,8 +36,8 @@ const socials = [
   {
     icon:  Github,
     label: "GitHub",
-    href:  "https://github.com/istakbalhussain",
-    username: "@istakbalhussain",
+    href:  "https://github.com/istakbal000",
+    username: "@istakbal000",
     color: "hover:border-white/30 hover:bg-white/5 hover:text-white",
   },
   {
